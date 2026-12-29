@@ -1,0 +1,25 @@
+date,machine,start_time,end_time,people_waiting,wait_minutes
+2026-12-01,Crossbar,05:12,05:32,1,20
+2026-12-01,Seated Cable Row,05:37,05:50,3,13
+2026-12-02,Core Exercise,05:53,06:14,2,21
+2026-12-03,Crossbar,05:06,05:29,1,23
+2026-12-04,Face Pulls,05:33,05:46,4,13
+2026-12-05,Bulgarian Split Squat,05:50,06:02,4,12
+2026-12-06,Boxing,05:07,05:30,1,23
+2026-12-08,Chest Fly,05:34,05:48,4,14
+2026-12-09,Calf Raises,05:52,06:06,2,14
+2026-12-11,Windcycles,05:05,05:30,1,25
+2026-12-12,Barbell Squat,05:34,05:46,2,12
+2026-12-14,Romanian Deadlift,05:48,06:01,3,13
+2026-12-15,Boxing,05:15,05:36,2,21
+2026-12-16,Incline Dumbbell Press,05:40,05:52,4,12
+2026-12-18,Tricep Rope Pushdown,05:56,06:10,4,14
+2026-12-19,Deadlift,05:09,05:23,4,14
+2026-12-21,Windcycles,05:26,05:47,2,21
+2026-12-22,Overhead Shoulder Press,05:52,06:05,4,13
+2026-12-24,Treadmill,05:14,05:34,1,20
+2026-12-26,Leg Press,05:36,05:49,3,13
+2026-12-28,Dumbbell Bicep Curl,05:53,06:05,2,12
+2026-12-29,Bench Press,05:04,05:16,2,12
+2026-12-29,Treadmill,05:19,05:41,2,22
+2026-12-29,Lat Pulldown,05:45,05:58,3,13
