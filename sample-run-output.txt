@@ -1,0 +1,49 @@
+
+==========================================================
+          GYM EQUIPMENT WAITING-TIME REPORT
+==========================================================
+Total valid observations : 24
+Different machines       : 20
+Average waiting time     : 16.25 minutes
+Median waiting time      : 14.0 minutes
+Shortest recorded wait   : 12 minutes
+Longest recorded wait    : 25 minutes
+
+Longest individual wait:
+  Windcycles on 2026-12-11 (25 minutes)
+
+WAITING TIME BY MACHINE
+----------------------------------------------------------
+Machine                         Count    Average     Max
+----------------------------------------------------------
+Windcycles                          2      23.0m     25m
+Boxing                              2      22.0m     23m
+Crossbar                            2      21.5m     23m
+Core Exercise                       1      21.0m     21m
+Treadmill                           2      21.0m     22m
+Chest Fly                           1      14.0m     14m
+Calf Raises                         1      14.0m     14m
+Tricep Rope Pushdown                1      14.0m     14m
+Deadlift                            1      14.0m     14m
+Seated Cable Row                    1      13.0m     13m
+Face Pulls                          1      13.0m     13m
+Romanian Deadlift                   1      13.0m     13m
+Overhead Shoulder Press             1      13.0m     13m
+Leg Press                           1      13.0m     13m
+Lat Pulldown                        1      13.0m     13m
+Bulgarian Split Squat               1      12.0m     12m
+Barbell Squat                       1      12.0m     12m
+Incline Dumbbell Press              1      12.0m     12m
+Dumbbell Bicep Curl                 1      12.0m     12m
+Bench Press                         1      12.0m     12m
+
+SIMPLE SUGGESTION
+----------------------------------------------------------
+Review availability and sharing of 'Windcycles'. It has the highest average in this dataset (23.0 minutes).
+The largest observed queue was 4 people for 'Face Pulls' on 2026-12-04.
+
+LIMITATIONS
+----------------------------------------------------------
+This report describes only the observations in this CSV. It does not prove the gym's busiest time for every day.
+If a machine has only one observation, its average is based on that single record. Collect more observations on different days before making staffing or equipment-purchase decisions.
+==========================================================
